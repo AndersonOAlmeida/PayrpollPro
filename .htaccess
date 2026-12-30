@@ -1,0 +1,12 @@
+Options -Indexes
+
+# Tudo é servido a partir de public/. Nada fora dela fica acessível pela web.
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Sem mod_rewrite, nega tudo em vez de expor o código.
+<IfModule !mod_rewrite.c>
+    Require all denied
+</IfModule>
