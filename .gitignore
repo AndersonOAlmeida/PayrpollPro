@@ -1,5 +1,4 @@
-config
-description
-HEAD
-info
-hooks
+.DS_Store
+.env
+.env.bak-teste
+storage/logs/*.log
